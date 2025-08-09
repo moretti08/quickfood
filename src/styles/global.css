@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'Gilroy-bold';
+    src: url('src/assets/font/Gilroy-Bold.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Gilroy-medium';
+    src: url('../assets/font/Gilroy-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Gilroy-semi-bold';
+    src: url('../assets/font/Gilroy-SemiBold.ttf') format('truetype');
+}
+
+:root {
+    --font-family-medium: "Gilroy-medium", sans-serif;
+    --font-family-bold: "Gilroy-bold", sans-serif;
+    --font-family-semi-bold: "Gilroy-semi-bold", sans-serif;
+    --font-family-extra-bold: "Gilroy-extra-bold", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body {
+    font-family: 'Gilroy', sans-serif;
+} */
